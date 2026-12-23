@@ -4,7 +4,7 @@ A beginner-level recreation of a selected section of the Nexlevr website, built 
 
 ## Live Demo
 
-nexlevr-quest1.vercel.app
+[View Live Website](https://nexlevr-quest1.vercel.app)
 
 
 ## Technologies Used
